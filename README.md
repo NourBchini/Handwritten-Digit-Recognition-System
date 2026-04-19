@@ -2,11 +2,11 @@
 
 A neural network-based system for recognizing handwritten digits using the MNIST dataset, achieving 97.68% test accuracy with a CNN architecture.
 
-## 🔢 Project Overview
+## Project Overview
 
 This project implements a convolutional neural network (CNN) for handwritten digit recognition using the MNIST dataset. The system processes 28x28 pixel grayscale images and classifies them into digits 0-9 with high accuracy, demonstrating practical computer vision applications.
 
-## 🎯 Key Features
+## Key Features
 
 - **High Accuracy**: 97.68% test accuracy on MNIST dataset
 - **CNN Architecture**: Convolutional neural network with multiple layers
@@ -15,7 +15,7 @@ This project implements a convolutional neural network (CNN) for handwritten dig
 - **Real-time Prediction**: Live digit recognition capability
 - **Comprehensive Evaluation**: Detailed performance metrics
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - **Python 3.13**
 - **TensorFlow/Keras** - Deep learning framework
@@ -24,7 +24,7 @@ This project implements a convolutional neural network (CNN) for handwritten dig
 - **Matplotlib** - Data visualization
 - **MNIST Dataset** - Handwritten digit database
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 03-handwritten-digit-recognition/
@@ -36,7 +36,7 @@ This project implements a convolutional neural network (CNN) for handwritten dig
 └── README.md
 ```
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 - Python 3.8+
@@ -61,7 +61,7 @@ jupyter notebook notebooks/num_rec.ipynb
 python src/digit_recognition.py
 ```
 
-## 🧠 Model Architecture
+## Model Architecture
 
 ### CNN Structure
 - **Input Layer**: 28x28x1 grayscale images
@@ -81,7 +81,7 @@ python src/digit_recognition.py
 - **Epochs**: 3
 - **Batch Size**: 128
 
-## 📊 Performance Metrics
+## Performance Metrics
 
 ### Training Results
 - **Training Accuracy**: 99.42%
@@ -112,7 +112,7 @@ x_test = tf.keras.utils.normalize(x_test, axis=1)
 - **Channels**: 1 (grayscale)
 - **Classes**: 10 (digits 0-9)
 
-## 🎨 Visualization Features
+## Visualization Features
 
 ### Training Progress
 - **Loss Curves**: Training and validation loss over epochs
@@ -124,7 +124,7 @@ x_test = tf.keras.utils.normalize(x_test, axis=1)
 - **Error Analysis**: Misclassified examples and patterns
 - **Feature Maps**: Convolutional layer activations
 
-## 🚀 Real-time Prediction
+## Real-time Prediction
 
 ### Live Recognition
 - **Camera Integration**: Real-time digit capture
@@ -137,7 +137,7 @@ x_test = tf.keras.utils.normalize(x_test, axis=1)
 - **Batch Processing**: Multiple image processing
 - **Model Serving**: Production-ready deployment
 
-## 📈 Model Optimization
+## Model Optimization
 
 ### Hyperparameter Tuning
 - **Learning Rate**: 0.001 (Adam optimizer)
@@ -151,7 +151,7 @@ x_test = tf.keras.utils.normalize(x_test, axis=1)
 - **Regularization**: L1/L2 regularization techniques
 - **Ensemble Methods**: Multiple model combination
 
-## 🔍 Error Analysis
+## Error Analysis
 
 ### Common Misclassifications
 - **Digit 4 vs 9**: Similar vertical structure
@@ -165,7 +165,7 @@ x_test = tf.keras.utils.normalize(x_test, axis=1)
 - **Ensemble Learning**: Multiple model predictions
 - **Transfer Learning**: Pre-trained feature extractors
 
-## 📝 Dataset Information
+## Dataset Information
 
 ### MNIST Dataset
 - **Source**: Modified NIST database
@@ -180,14 +180,14 @@ x_test = tf.keras.utils.normalize(x_test, axis=1)
 - **Variability**: High (diverse handwriting styles)
 - **Standardization**: Industry-standard benchmark
 
-## 🚨 Limitations
+## Limitations
 
 - **Single Dataset**: Trained only on MNIST
 - **Grayscale Only**: No color information
 - **Fixed Size**: 28x28 pixel requirement
 - **Handwritten Only**: Not suitable for printed digits
 
-## 🤝 Contributing
+## Contributing
 
 1. Fork the repository
 2. Create a feature branch
@@ -195,11 +195,11 @@ x_test = tf.keras.utils.normalize(x_test, axis=1)
 4. Add tests if applicable
 5. Submit a pull request
 
-## 📄 License
+## License
 
 This project is open source and available under the MIT License.
 
-## 👨‍💻 Author
+## Author
 
 **Nour Bchini**
 - Computer Science Student at Skidmore College
